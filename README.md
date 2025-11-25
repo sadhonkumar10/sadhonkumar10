@@ -1,6 +1,12 @@
+# 👋 Hi there, I'm Sadhon Kumar Dey 
+
+### 💻 Frontend Developer |  Currently Learning React  
+
 ## About Me
 
 I'm a passionate MERN Stack Developer focused on Front-end development using HTML, CSS,Tailwind CSS, JavaScript, and React. I’m currently a Computer Science student, constantly improving my skills and working on personal projects to gain more real-world experience. My goal is to become a professional full-stack developer in the near future.
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=sadhonkumar10&label=Profile%20views&color=0e75b6&style=flat" alt="mayershohag" /> </p>
 
 ## My Skills
 
@@ -17,6 +23,12 @@ I'm a passionate MERN Stack Developer focused on Front-end development using HTM
 
 <img alt="Mark streak" src="https://github-readme-streak-stats-five-roan.vercel.app?user=sadhonkumar10&theme=dark"></td><td width="50%" align="center">
 <img align="center" src="https://readme-stats-fork-mauve.vercel.app/api/top-langs/?username=sadhonkumar10&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=6"></td></tr></tbody></table>
+
+### 📈 Activity Graph
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sadhonkumar10&theme=github-dark)
+
+
+
 
 ## Connect with me
 
